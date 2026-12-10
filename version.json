@@ -1,6 +1,5 @@
 {
   "changelog": [
-    "Testversion 5.1.1: Dies ist nur ein Update-Test. Installiert wird dieselbe Version 5.1.0 noch einmal, deine Daten bleiben erhalten.",
     "Neutrale, weitergebbare Version: Die Setup-Datei enthält nur das Programm, keine Daten des Herausgebers. Jede Person, die Pyrion installiert, richtet sich ihr eigenes Konto ein.",
     "Die Ersteinrichtung fragt jetzt den eigenen Namen (Benutzernamen) ab. Startbildschirm, Fenstertitel und Info-Dialog zeigen danach den eigenen Namen statt eines fest eingebauten.",
     "Vorhandene Konten und Daten funktionieren unverändert weiter; niemand muss seinen Namen ändern."
@@ -8,5 +7,5 @@
   "download_url": "https://github.com/Flaemmchen/pyrion/releases/download/v5.1.0/Pyrion-Setup-5.1.0.exe",
   "release_date": "10.12.2026",
   "sha256": "024557e4ca3e12c6d48494433acb82a8ff7ed34a8b808e4e098ad6aa6a71bef6",
-  "version": "5.1.1"
+  "version": "5.1.0"
 }
