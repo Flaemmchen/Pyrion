@@ -32,3 +32,13 @@ Beim ersten Start richtest du dein eigenes Konto mit deinem Namen ein. Windows z
 ## Über Pyrion
 
 Pyrion entsteht am Kanal „Die rote Flamme“ und wird dort täglich eingesetzt. Feedback und Fehlerberichte sind willkommen.
+
+## Lizenz
+
+Pyrion ist Freeware. © 2026 Flaemmchen (Die rote Flamme). Alle Rechte vorbehalten.
+
+Du darfst Pyrion kostenlos nutzen und unverändert weitergeben. Verkauf, Verleih gegen Entgelt, Veränderungen, die Dekompilierung zur Erstellung abgeleiteter Werke und die Ausgabe als eigenes Werk sind ohne schriftliche Erlaubnis des Urhebers nicht gestattet. Der Copyright-Hinweis muss erhalten bleiben. Den vollständigen Lizenztext findest du in der Datei LICENSE in diesem Repository und im Programm in der Hilfe im Thema „Lizenz“.
+
+Pyrion wird ohne Gewährleistung bereitgestellt. Die Nutzung erfolgt auf eigenes Risiko.
+
+Freiwillige Spenden sind willkommen, aber keine Bedingung für die Nutzung: https://paypal.me/DieRoteFlamme
