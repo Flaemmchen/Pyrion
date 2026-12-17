@@ -1,11 +1,18 @@
 {
+  "version": "5.2.0",
+  "release_date": "2026-12-17",
   "changelog": [
-    "Neutrale, weitergebbare Version: Die Setup-Datei enthält nur das Programm, keine Daten des Herausgebers. Jede Person, die Pyrion installiert, richtet sich ihr eigenes Konto ein.",
-    "Die Ersteinrichtung fragt jetzt den eigenen Namen (Benutzernamen) ab. Startbildschirm, Fenstertitel und Info-Dialog zeigen danach den eigenen Namen statt eines fest eingebauten.",
-    "Vorhandene Konten und Daten funktionieren unverändert weiter; niemand muss seinen Namen ändern."
+    "YouTube-Abgleich: erkennt veroeffentlichte Folgen und markiert sie automatisch (Einrichtung unter Optionen, YouTube-Einstellungen).",
+    "Neue Wochenansicht mit Sendeplan-Raster, Verschieben per Ziehen oder Rechtsklick.",
+    "Shorts-Momente pro Folge mit Export als Textdatei.",
+    "Naechste Folgennummer wird beim Anlegen automatisch vorgeschlagen.",
+    "Beschreibungs-Vorlagen pro Serie mit Platzhaltern und Knopf „Beschreibung kopieren“.",
+    "Neue Statistik-Ansicht pro Serie, mit Aufrufzahlen bei API-Schluessel.",
+    "Ein-Klick-Sicherung als ZIP mit Notfall-Sicherung vor dem Einspielen.",
+    "Knopf „In YouTube Studio oeffnen“ plus Video-ID-Feld im Folgenformular.",
+    "Neuer Hilfe-Knopf mit eingebautem Tutorial: alle Funktionen Schritt fuer Schritt erklaert, mit Suche (Taste F1).",
+    "Neuer Spenden-Knopf: freiwillige Unterstuetzung per Spenden-Adresse des Herausgebers, die bereits eingetragen ist (aenderbar unter Optionen, Spenden-Adresse einstellen). Pyrion bleibt kostenlos."
   ],
-  "download_url": "https://github.com/Flaemmchen/pyrion/releases/download/v5.1.0/Pyrion-Setup-5.1.0.exe",
-  "release_date": "10.12.2026",
-  "sha256": "024557e4ca3e12c6d48494433acb82a8ff7ed34a8b808e4e098ad6aa6a71bef6",
-  "version": "5.1.0"
+  "download_url": "https://github.com/Flaemmchen/pyrion/releases/download/v5.2.0/Pyrion-Setup-5.2.0.exe",
+  "sha256": "fa365cc628662f5d8d38c7fa817da0885960125a73cfac4ecfdaaff8eaac4a39"
 }
